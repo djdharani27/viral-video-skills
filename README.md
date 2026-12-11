@@ -5,7 +5,7 @@ A complete rule set for turning any topic into a YouTube video: brief, research,
 ## Install with one command
 
 ```bash
-npx skills add <your-github-user>/viral-video-skills@viral-video -g -y
+npx skills add djdharani27/viral-video-skills@viral-video -g -y
 ```
 
 Works with Claude Code, Cursor, Codex, GitHub Copilot, Windsurf, Gemini, Cline, OpenCode and other agents supported by the Skills CLI.
