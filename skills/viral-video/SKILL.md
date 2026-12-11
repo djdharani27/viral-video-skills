@@ -1,5 +1,5 @@
 ---
-name: Viral Video System
+name: viral-video
 description: Turn any topic into a complete YouTube video — brief, research, title/thumbnail, script, audio timeline, footage mapping, editing, packaging, QC, publishing and growth. Use whenever the user asks to make, plan, reverse-engineer or improve a video.
 ---
 
